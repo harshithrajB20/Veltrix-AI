@@ -1,0 +1,49 @@
+check,dataset,issues,status
+Required columns,customers,0,PASS
+Required columns,geolocation,0,PASS
+Required columns,orders,0,PASS
+Required columns,order_items,0,PASS
+Required columns,payments,0,PASS
+Required columns,reviews,0,PASS
+Required columns,products,0,PASS
+Required columns,sellers,0,PASS
+Required columns,categories,0,PASS
+Null primary keys,customers,0,PASS
+Duplicate primary keys,customers,0,PASS
+Null primary keys,orders,0,PASS
+Duplicate primary keys,orders,0,PASS
+Null primary keys,order_items,0,PASS
+Duplicate primary keys,order_items,0,PASS
+Null primary keys,payments,0,PASS
+Duplicate primary keys,payments,0,PASS
+Null primary keys,products,0,PASS
+Duplicate primary keys,products,0,PASS
+Null primary keys,sellers,0,PASS
+Duplicate primary keys,sellers,0,PASS
+Null primary keys,categories,0,PASS
+Duplicate primary keys,categories,0,PASS
+Foreign key: customer_id -> customers,orders,0,PASS
+Foreign key: order_id -> orders,order_items,0,PASS
+Foreign key: product_id -> products,order_items,0,PASS
+Foreign key: seller_id -> sellers,order_items,0,PASS
+Foreign key: order_id -> orders,payments,0,PASS
+Foreign key: order_id -> orders,reviews,0,PASS
+Valid range: price,order_items,0,PASS
+Valid range: freight_value,order_items,0,PASS
+Valid range: payment_value,payments,0,PASS
+Valid range: payment_installments,payments,0,PASS
+Valid range: review_score,reviews,0,PASS
+Valid range: geolocation_lat,geolocation,0,PASS
+Valid range: geolocation_lng,geolocation,0,PASS
+Valid ZIP prefix,customers,0,PASS
+Valid ZIP prefix,geolocation,0,PASS
+Valid ZIP prefix,sellers,0,PASS
+Exact duplicate rows,customers,0,PASS
+Exact duplicate rows,geolocation,0,PASS
+Exact duplicate rows,orders,0,PASS
+Exact duplicate rows,order_items,0,PASS
+Exact duplicate rows,payments,0,PASS
+Exact duplicate rows,reviews,0,PASS
+Exact duplicate rows,products,0,PASS
+Exact duplicate rows,sellers,0,PASS
+Exact duplicate rows,categories,0,PASS
