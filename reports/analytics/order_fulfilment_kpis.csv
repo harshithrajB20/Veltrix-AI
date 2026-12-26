@@ -1,0 +1,2 @@
+total_orders,delivered_orders,canceled_orders,unavailable_orders,delivery_rate,cancellation_rate
+99441,96478,625,609,97.02,0.63

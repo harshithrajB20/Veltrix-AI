@@ -1,0 +1,11 @@
+validation_check,status
+merchandise_value_reconciliation,PASS
+freight_value_reconciliation,PASS
+item_volume_reconciliation,PASS
+category_sales_share_reconciliation,PASS
+pareto_cumulative_total,PASS
+review_count_and_score_bounds,PASS
+catalogue_product_reconciliation,PASS
+freight_report_reconciliation,PASS
+monthly_category_sales_reconciliation,PASS
+category_coverage_reconciliation,PASS

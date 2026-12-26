@@ -1,0 +1,12 @@
+validation_check,status
+customer_type_reconciliation,PASS
+frequency_reconciliation,PASS
+spending_segment_reconciliation,PASS
+inactivity_reconciliation,PASS
+lifetime_customer_reconciliation,PASS
+repeat_customer_reconciliation,PASS
+purchase_interval_reconciliation,PASS
+cohort_month_zero_retention,PASS
+cohort_retention_bounds,PASS
+cohort_customer_count_bounds,PASS
+repeat_rate_bounds,PASS

@@ -1,0 +1,9 @@
+order_status,total_orders,expected_value,recorded_payment,net_difference
+delivered,96478,15419773.75,15422461.77,2688.02
+shipped,1107,177129.34,177213.96,84.62
+canceled,625,105885.72,143255.60,37369.88
+unavailable,609,2140.49,126479.51,124339.02
+invoiced,314,68988.75,69137.99,149.24
+processing,301,69394.11,69394.11,0.00
+created,5,0.00,688.10,688.10
+approved,2,241.08,241.08,0.00

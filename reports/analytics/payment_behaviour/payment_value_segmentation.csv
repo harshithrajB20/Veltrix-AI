@@ -1,0 +1,5 @@
+payment_value_segment,total_orders,total_payment_value,average_order_payment
+Below 100,47255,2847137.02,60.25
+100-299.99,41868,6916923.42,165.21
+300-999.99,9143,4375575.76,478.57
+1000 and Above,1174,1869235.92,1592.19
