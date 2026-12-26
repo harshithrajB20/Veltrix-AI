@@ -1,0 +1,15 @@
+check,status
+order_count,PASS
+order_unique,PASS
+customer_count,PASS
+customer_unique,PASS
+rfm_finite,PASS
+rfm_valid,PASS
+frequency_total,PASS
+monetary_total,PASS
+segment_coverage,PASS
+cluster_coverage,PASS
+segment_sales,PASS
+cluster_sales,PASS
+score_bounds,PASS
+cluster_count,PASS
