@@ -1,0 +1,15 @@
+validation_type,table,columns,duplicate_keys,null_keys,unmatched_records,status,reference_table,reference_column
+PRIMARY KEY,categories,product_category_name,0,0,0,PASS,,
+PRIMARY KEY,customers,customer_id,0,0,0,PASS,,
+PRIMARY KEY,orders,order_id,0,0,0,PASS,,
+PRIMARY KEY,order_items,"order_id, order_item_id",0,0,0,PASS,,
+PRIMARY KEY,payments,"order_id, payment_sequential",0,0,0,PASS,,
+PRIMARY KEY,products,product_id,0,0,0,PASS,,
+PRIMARY KEY,sellers,seller_id,0,0,0,PASS,,
+FOREIGN KEY,orders,customer_id,0,0,0,PASS,customers,customer_id
+FOREIGN KEY,order_items,order_id,0,0,0,PASS,orders,order_id
+FOREIGN KEY,order_items,product_id,0,0,0,PASS,products,product_id
+FOREIGN KEY,order_items,seller_id,0,0,0,PASS,sellers,seller_id
+FOREIGN KEY,payments,order_id,0,0,0,PASS,orders,order_id
+FOREIGN KEY,reviews,order_id,0,0,0,PASS,orders,order_id
+FOREIGN KEY,products,product_category_name,0,0,623,WARNING,categories,product_category_name
