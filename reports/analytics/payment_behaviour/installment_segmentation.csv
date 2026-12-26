@@ -1,0 +1,7 @@
+installment_segment,total_transactions,total_payment_value,average_transaction_value
+7-12 Installments,12022,4006830.67,333.29
+2-3 Installments,22874,3070386.83,134.23
+4-6 Installments,16257,2947693.72,181.32
+Single Payment,25455,2440445.43,95.87
+Over 12 Installments,185,76538.91,413.72
+Invalid or Zero Installments,2,188.63,94.32

@@ -1,0 +1,8 @@
+order_status,associated_orders,total_payment_transactions,recorded_payment_value
+shipped,1107,1166,177213.96
+canceled,625,664,143255.60
+unavailable,609,649,126479.51
+processing,301,319,69394.11
+invoiced,314,325,69137.99
+created,5,5,688.10
+approved,2,2,241.08

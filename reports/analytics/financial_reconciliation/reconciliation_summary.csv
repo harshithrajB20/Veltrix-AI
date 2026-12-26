@@ -1,0 +1,6 @@
+reconciliation_status,total_orders,expected_value,recorded_payment,net_difference,absolute_difference
+Reconciled,98362,15793088.78,15793088.11,-0.67,2.73
+Missing Item Records,775,0.00,162591.95,162591.95,162591.95
+Payment Above Item Value,264,40241.09,43311.23,3070.14,3070.14
+Payment Below Item Value,39,10079.91,9880.83,-199.08,199.08
+Missing Payment Records,1,143.46,0.00,-143.46,143.46

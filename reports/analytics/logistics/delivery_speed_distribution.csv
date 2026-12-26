@@ -1,0 +1,6 @@
+delivery_segment,total_orders,order_percentage,average_delivery_days
+0-3 days,4753,4.93,2.20
+3-7 days,21293,22.07,5.21
+7-14 days,40212,41.68,10.09
+14-30 days,25662,26.60,19.29
+Over 30 days,4550,4.72,41.64

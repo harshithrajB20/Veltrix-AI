@@ -1,0 +1,51 @@
+customer_state,customer_city,unique_customers,total_orders,merchandise_value
+SP,sao paulo,14528,15045,1859556.83
+RJ,rio de janeiro,6361,6601,955573.97
+MG,belo horizonte,2606,2697,346039.04
+DF,brasilia,2013,2071,295814.72
+PR,curitiba,1434,1489,205999.33
+SP,campinas,1363,1406,184657.87
+RS,porto alegre,1292,1342,182319.55
+BA,salvador,1154,1188,173273.05
+SP,guarulhos,1111,1144,139008.19
+RJ,niteroi,788,825,115890.26
+SP,sao bernardo do campo,881,911,102514.23
+SP,santos,680,700,98349.40
+GO,goiania,641,660,96547.85
+CE,fortaleza,609,618,93269.67
+SP,santo andre,750,777,89380.83
+PE,recife,571,593,85186.33
+SC,florianopolis,535,556,84043.85
+SP,osasco,697,724,80820.34
+SP,jundiai,532,549,80398.04
+PA,belem,418,428,78002.75
+SP,sao jose dos campos,644,667,75425.31
+SP,sorocaba,588,609,74638.18
+SP,ribeirao preto,479,499,64672.27
+MG,juiz de fora,412,423,64456.78
+RJ,nova iguacu,415,423,58217.83
+MS,campo grande,308,312,56513.68
+ES,vitoria,360,373,52038.60
+PB,joao pessoa,234,245,51502.15
+RJ,sao goncalo,377,385,50833.27
+SP,mogi das cruzes,362,374,50295.68
+MA,sao luis,326,335,50141.82
+SP,barueri,406,419,49995.71
+SP,piracicaba,349,356,49173.47
+PI,teresina,261,271,49028.57
+MG,contagem,406,415,48561.04
+MG,uberlandia,360,367,47560.57
+ES,vila velha,317,326,46895.83
+SP,sao jose do rio preto,324,329,46669.73
+PR,londrina,290,298,45867.97
+AL,maceio,233,236,43592.59
+SP,maua,308,317,43360.96
+SP,bauru,257,263,38903.69
+SP,praia grande,278,296,38303.17
+MT,cuiaba,237,243,38178.84
+PR,maringa,251,260,37299.20
+SP,indaiatuba,263,274,36862.60
+RS,caxias do sul,210,220,36033.19
+RN,natal,199,203,35751.38
+ES,serra,272,278,35184.07
+MG,divinopolis,131,132,34932.97

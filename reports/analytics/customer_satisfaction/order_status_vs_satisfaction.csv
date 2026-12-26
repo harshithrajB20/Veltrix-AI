@@ -1,0 +1,9 @@
+order_status,reviewed_orders,average_review_score,negative_review_rate
+delivered,95832,4.16,12.77
+shipped,1032,2.00,69.28
+canceled,605,1.80,76.69
+unavailable,595,1.53,84.71
+invoiced,309,1.64,81.88
+processing,295,1.27,92.54
+created,3,2.33,66.67
+approved,2,2.50,50.00

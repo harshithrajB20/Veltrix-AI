@@ -1,0 +1,75 @@
+category,items_sold,merchandise_value,total_freight_value,average_item_freight,freight_value_percentage,freight_status
+home_comfort_2,30,760.27,410.31,13.68,35.05,Low Volume
+flowers,33,1110.04,488.87,14.81,30.58,Low Volume
+furniture_mattress_and_upholstery,37,4323.38,1581.37,42.74,26.78,Low Volume
+christmas_supplies,150,8737.84,3190.91,21.27,26.75,High Freight Burden
+diapers_and_hygiene,37,1500.79,545.40,14.74,26.65,Low Volume
+cds_dvds_musicals,14,730.00,224.99,16.07,23.56,Low Volume
+signaling_and_security,197,21315.05,6477.54,32.88,23.31,Standard Freight Burden
+electronics,2729,155043.93,45679.16,16.74,22.76,Standard Freight Burden
+food_drink,269,14942.88,4394.89,16.34,22.73,Standard Freight Burden
+dvds_blu_ray,61,4542.59,1227.25,20.12,21.27,Low Volume
+fashion_sport,29,2094.52,563.03,19.41,21.19,Low Volume
+furniture_living_room,495,67350.70,17694.37,35.75,20.81,Standard Freight Burden
+kitchen_dining_laundry_garden_furniture,274,45531.98,11540.99,42.12,20.22,Standard Freight Burden
+drinks,361,21529.84,5441.27,15.07,20.17,Standard Freight Burden
+office_furniture,1668,268154.31,67057.05,40.20,20.00,Standard Freight Burden
+food,499,28731.15,7063.53,14.16,19.73,Standard Freight Burden
+furniture_decor,8160,711927.69,168402.23,20.64,19.13,Standard Freight Burden
+housewares,6795,615628.69,142763.56,21.01,18.82,Standard Freight Burden
+furniture_bedroom,103,19051.80,4327.42,42.01,18.51,Standard Freight Burden
+books_technical,263,18702.23,4198.84,15.97,18.33,Standard Freight Burden
+telephony,4430,309860.23,69342.39,15.65,18.29,Standard Freight Burden
+fashio_female_clothing,45,2634.94,583.50,12.97,18.13,Low Volume
+luggage_accessories,1077,138701.63,30076.49,27.93,17.82,Standard Freight Burden
+fashion_shoes,257,23001.46,4813.37,18.73,17.31,Standard Freight Burden
+costruction_tools_garden,232,25096.28,5187.66,22.36,17.13,Standard Freight Burden
+garden_tools,4268,470495.28,96650.40,22.65,17.04,Standard Freight Burden
+fashion_bags_accessories,1985,149329.39,30558.90,15.39,16.99,Standard Freight Burden
+stationery,2466,223788.69,45786.36,18.57,16.98,Standard Freight Burden
+arts_and_craftmanship,24,1814.01,370.13,15.42,16.95,Low Volume
+fashion_underwear_beach,127,9305.95,1854.07,14.60,16.61,Standard Freight Burden
+fashion_male_clothing,125,10452.33,2062.62,16.50,16.48,Standard Freight Burden
+bed_bath_table,10953,1023434.76,201774.50,18.42,16.47,Standard Freight Burden
+industry_commerce_and_business,265,38498.81,7580.53,28.61,16.45,Standard Freight Burden
+books_general_interest,537,45302.15,8880.39,16.54,16.39,Standard Freight Burden
+market_place,305,27795.77,5318.61,17.44,16.06,Standard Freight Burden
+construction_tools_lights,301,39957.00,7490.14,24.88,15.79,Standard Freight Burden
+cine_photo,70,6674.47,1227.71,17.54,15.54,Low Volume
+pet_shop,1924,211695.64,38918.56,20.23,15.53,Standard Freight Burden
+party_supplies,42,4465.19,820.19,19.53,15.52,Low Volume
+home_appliances,754,78832.48,14469.30,19.19,15.51,Standard Freight Burden
+sports_leisure,8431,954852.55,163404.36,19.38,14.61,Standard Freight Burden
+home_construction,596,81407.57,13614.80,22.84,14.33,Standard Freight Burden
+baby,2982,400421.84,66305.81,22.24,14.21,Standard Freight Burden
+books_imported,57,4418.86,732.08,12.84,14.21,Low Volume
+tablets_printing_image,83,7528.41,1226.20,14.77,14.01,Low Volume
+la_cuisine,14,2054.99,333.55,23.83,13.96,Low Volume
+computers_accessories,7644,888724.61,143999.16,18.84,13.94,Standard Freight Burden
+art,197,23657.30,3828.23,19.43,13.93,Standard Freight Burden
+toys,4030,471286.48,75774.58,18.80,13.85,Standard Freight Burden
+unknown,1537,170726.63,26969.06,17.55,13.64,Standard Freight Burden
+auto,4140,578966.65,90488.10,21.86,13.52,Standard Freight Burden
+fashion_childrens_clothes,7,519.95,78.72,11.25,13.15,Low Volume
+security_and_services,2,283.29,41.22,20.61,12.70,Low Volume
+home_confort,429,58008.45,8429.77,19.65,12.69,Standard Freight Burden
+health_beauty,9465,1233131.72,178957.81,18.91,12.67,Standard Freight Burden
+construction_tools_construction,916,142108.49,20273.52,22.13,12.49,Standard Freight Burden
+perfumery,3340,390144.65,53026.98,15.88,11.97,Standard Freight Burden
+cool_stuff,3718,610204.10,81476.79,21.91,11.78,Standard Freight Burden
+consoles_games,1089,148003.37,19094.36,17.53,11.43,Standard Freight Burden
+costruction_tools_tools,103,15903.95,2030.22,19.71,11.32,Standard Freight Burden
+air_conditioning,289,53323.56,6530.99,22.60,10.91,Standard Freight Burden
+music,38,6034.35,690.51,18.17,10.27,Low Volume
+audio,362,50570.60,5684.72,15.70,10.11,Standard Freight Burden
+musical_instruments,651,184315.74,17871.38,27.45,8.84,Standard Freight Burden
+construction_tools_safety,183,38773.22,3730.80,20.39,8.78,Standard Freight Burden
+home_appliances_2,231,107953.95,10254.57,44.39,8.67,Standard Freight Burden
+gaming_pc,8,1306.95,123.15,15.39,8.61,Low Volume
+watches_gifts,5859,1166176.98,98156.14,16.75,7.76,Standard Freight Burden
+small_appliances,658,182754.12,15354.35,23.33,7.75,Standard Freight Burden
+fixed_telephony,255,55315.21,4501.33,17.65,7.53,Standard Freight Burden
+agro_industry_and_commerce,206,70566.10,5637.20,27.37,7.40,Standard Freight Burden
+portable_kitchen_and_food_preparation,14,3933.63,294.42,21.03,6.96,Low Volume
+small_appliances_home_oven_and_coffee,73,46589.56,2656.34,36.39,5.39,Low Volume
+computers,199,218684.14,9665.62,48.57,4.23,Standard Freight Burden

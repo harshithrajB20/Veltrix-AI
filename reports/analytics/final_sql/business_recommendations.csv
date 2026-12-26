@@ -1,0 +1,7 @@
+priority,business_area,finding,recommendation,success_metric
+High,Logistics,Late delivery negative review rate: 62.36% vs 9.23% on time.,Investigate late-delivery routes and test proactive delivery interventions.,Late delivery rate and negative review rate
+High,Finance,"775 orders have missing item records, associated with BRL 162,591.95.",Investigate missing records and implement reconciliation monitoring.,Unresolved reconciliation exceptions
+High,Customer Retention,Observed repeat purchase rate: 3.00%.,Test targeted second-purchase campaigns and RFM-based customer engagement.,30-day and 90-day repeat purchase rates
+High,Seller Management,533 active sellers contribute approximately 80% of sales.,Monitor seller concentration and develop seller support programs.,Seller concentration and service quality
+Medium,Product Strategy,Leading category: health_beauty.,Test category-specific marketing and cross-selling campaigns.,Incremental merchandise value
+Medium,Regional Strategy,Leading customer state: SP.,Evaluate regional fulfillment options using demand and logistics data.,Delivery duration and freight burden

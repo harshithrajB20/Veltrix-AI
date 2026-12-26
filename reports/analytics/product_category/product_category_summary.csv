@@ -1,0 +1,11 @@
+query_name,result_rows,result_columns,duration_seconds,status
+category_performance_overview,74,8,3.4936,PASS
+top_20_categories,20,6,3.8826,PASS
+top_100_products,100,8,5.7689,PASS
+monthly_category_sales,1241,8,4.5928,PASS
+category_sales_contribution,74,5,2.6602,PASS
+category_pareto_analysis,74,7,2.6481,PASS
+category_customer_satisfaction,74,8,5.3152,PASS
+category_freight_analysis,74,7,3.0337,PASS
+category_performance_risk,74,8,7.9804,PASS
+product_catalogue_utilization,74,5,1.8428,PASS

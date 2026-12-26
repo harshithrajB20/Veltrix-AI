@@ -1,0 +1,4 @@
+route_type,evaluated_orders,average_order_freight,average_delivery_days,late_delivery_rate
+Interstate,61648,26.88,15.17,8.06
+Same State,34575,15.35,7.95,4.52
+Mixed,247,40.78,6.88,0.40

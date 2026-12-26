@@ -1,0 +1,5 @@
+customer_segment,total_customers,total_merchandise_value,average_customer_spending,customer_percentage,merchandise_value_share
+Medium Value,31817,5303027.36,166.67,34.08,40.11
+High Value,7134,3539768.77,496.18,7.64,26.77
+Low Value,53466,2855757.31,53.41,57.27,21.60
+Premium Value,941,1522944.67,1618.43,1.01,11.52

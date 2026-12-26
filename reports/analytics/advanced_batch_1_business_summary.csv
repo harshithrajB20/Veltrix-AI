@@ -1,0 +1,17 @@
+metric,value
+registered_sellers,3095
+sellers_with_delivered_sales,2970
+total_merchandise_value,13221498.11
+core_sellers,533
+core_seller_sales,10579610.39
+excellent_sellers,402
+high_risk_sellers,0
+insufficient_data_sellers,2343
+evaluated_deliveries,96470
+average_delivery_days,12.56
+on_time_delivery_rate,93.23
+late_orders,6534
+total_reviews,99224
+average_review_score,4.09
+positive_review_rate,77.07
+negative_reviews,14575
