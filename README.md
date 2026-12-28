@@ -1,6 +1,10 @@
 
 # Veltrix AI
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-brightgreen)](https://veltrix-ai-10.streamlit.app/)
 
+## Live Application
+
+https://veltrix-ai-10.streamlit.app/
 ### Retail & Operational Intelligence Platform
 
 **Analyze. Predict. Optimize.**
