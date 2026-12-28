@@ -36,3 +36,7 @@ data/processed/*
 .idea/
 .DS_Store
 Thumbs.db
+# Temporary development files
+model_source.txt
+report_schemas.txt
+INSTALL.txt
