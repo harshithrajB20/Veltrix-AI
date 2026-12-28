@@ -1,0 +1,4 @@
+payment_segment,total_orders,total_payment_value,average_order_payment
+Single Transaction,96479,15516764.17,160.83
+Multiple Payment Methods,2246,338870.19,150.88
+Multiple Transactions Same Method,715,153237.76,214.32

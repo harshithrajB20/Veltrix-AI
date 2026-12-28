@@ -1,0 +1,6 @@
+review_priority,total_orders,net_difference,absolute_difference
+Missing Records Review,776,162448.49,162735.41
+Medium Priority Review,96,1795.43,2103.45
+Low Priority Review,204,661.92,752.06
+High Priority Review,3,413.71,413.71
+Reconciled,98362,-0.67,2.73

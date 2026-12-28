@@ -1,0 +1,6 @@
+delay_segment,late_orders,average_delay_days,maximum_delay_days
+1-3 days,1870,1.83,3
+4-7 days,1802,5.52,7
+8-14 days,1478,10.59,14
+15-30 days,1039,20.39,30
+Over 30 days,345,55.65,188

@@ -1,0 +1,9 @@
+view_name,rows,columns,duration_seconds,status
+vw_order_financials,99441,11,2.8205,PASS
+vw_order_analytics,99441,25,10.3255,PASS
+vw_monthly_business,23,12,6.6801,PASS
+vw_customer_rfm,93358,8,10.703,PASS
+vw_product_performance,32951,8,5.7076,PASS
+vw_seller_performance,3095,8,2.3195,PASS
+vw_delivery_analytics,96470,13,7.964,PASS
+vw_regional_performance,27,10,7.8083,PASS

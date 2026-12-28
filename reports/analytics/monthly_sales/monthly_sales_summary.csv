@@ -1,0 +1,9 @@
+query_name,result_rows,result_columns,duration_seconds,status
+monthly_sales_performance,23,7,4.484,PASS
+month_over_month_growth,22,4,1.795,PASS
+year_over_year_growth,10,4,2.1364,PASS
+monthly_average_order_value,23,4,1.178,PASS
+cumulative_sales,23,3,2.1015,PASS
+rolling_three_month_average,23,3,2.1867,PASS
+monthly_sales_ranking,23,5,2.2096,PASS
+seasonal_purchasing_patterns,12,7,2.2318,PASS

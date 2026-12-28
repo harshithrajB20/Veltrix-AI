@@ -1,0 +1,28 @@
+customer_state,evaluated_orders,late_delivery_rate,average_delivery_days,logistics_risk
+AL,397,21.41,24.54,High Risk
+MA,717,17.43,21.57,High Risk
+SE,335,15.22,21.52,High Risk
+PI,476,13.87,19.46,Moderate Risk
+CE,1279,13.76,21.27,Moderate Risk
+RR,41,12.20,29.39,Insufficient Volume
+BA,3256,12.16,19.34,Moderate Risk
+RJ,12350,12.11,15.31,Moderate Risk
+PA,946,11.21,23.77,Moderate Risk
+ES,1995,10.73,15.79,Moderate Risk
+PB,517,10.44,20.43,Moderate Risk
+TO,274,9.85,17.66,Standard
+MS,701,9.70,15.62,Standard
+PE,1593,9.60,18.45,Standard
+RN,474,9.28,19.28,Standard
+SC,3546,8.21,14.95,Standard
+GO,1957,6.54,15.61,Standard
+RS,5344,6.08,15.30,Standard
+MT,886,5.98,18.06,Standard
+DF,2080,5.67,12.97,Standard
+MG,11354,4.57,12.01,Standard
+SP,40494,4.49,8.76,Standard
+PR,4923,4.04,11.99,Standard
+AC,80,3.75,21.04,Insufficient Volume
+AP,67,2.99,27.19,Insufficient Volume
+RO,243,2.88,19.37,Standard
+AM,145,2.76,26.43,Standard

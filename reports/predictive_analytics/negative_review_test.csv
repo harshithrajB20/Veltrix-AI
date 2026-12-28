@@ -1,0 +1,2 @@
+task,model,threshold,train_rows,validation_rows,test_rows,test_positive_rate,accuracy,precision,recall,f1,f2,roc_auc,average_precision,baseline_average_precision
+negative_review,logistic,0.05,43263,13614,12448,0.09599935732647814,0.09599935732647814,0.09599935732647814,1.0,0.17518141171296636,0.3468191316461574,0.5131527176202572,0.1032508927166955,0.09599935732647814

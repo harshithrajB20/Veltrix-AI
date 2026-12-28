@@ -1,0 +1,11 @@
+module,query_name,result_rows,result_columns,duration_seconds,status
+logistics,delivery_performance_overview,1,5,0.4006,PASS
+logistics,monthly_delivery_performance,23,4,0.5735,PASS
+logistics,regional_delivery_performance,27,5,1.58,PASS
+logistics,delivery_speed_distribution,5,4,0.9862,PASS
+logistics,delay_severity_distribution,5,4,0.3869,PASS
+logistics,fulfillment_stage_duration,1,4,0.4621,PASS
+logistics,regional_freight_analysis,27,6,2.3139,PASS
+logistics,route_delivery_comparison,3,5,4.2839,PASS
+logistics,category_delivery_performance,74,4,2.6185,PASS
+logistics,regional_logistics_risk,27,5,1.4829,PASS

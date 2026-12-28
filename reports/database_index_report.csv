@@ -1,0 +1,19 @@
+table_name,index_name,columns,unique
+customers,idx_customer_location,"customer_state, customer_city",False
+customers,idx_customer_unique_id,customer_unique_id,False
+customers,idx_customer_zip,customer_zip_code_prefix,False
+sellers,idx_seller_location,"seller_state, seller_city",False
+sellers,idx_seller_zip,seller_zip_code_prefix,False
+products,idx_product_category,product_category_name,False
+orders,idx_order_customer,customer_id,False
+orders,idx_order_delivery,order_delivered_customer_date,False
+orders,idx_order_purchase,order_purchase_timestamp,False
+orders,idx_order_status,order_status,False
+order_items,idx_item_product,product_id,False
+order_items,idx_item_seller,seller_id,False
+payments,idx_payment_type,payment_type,False
+reviews,idx_review_id,review_id,False
+reviews,idx_review_order,order_id,False
+reviews,idx_review_score,review_score,False
+geolocation,idx_geo_location,"geolocation_state, geolocation_city",False
+geolocation,idx_geo_zip,geolocation_zip_code_prefix,False

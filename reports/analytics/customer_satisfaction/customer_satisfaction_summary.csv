@@ -1,0 +1,11 @@
+module,query_name,result_rows,result_columns,duration_seconds,status
+customer_satisfaction,review_overview,1,7,0.4521,PASS
+customer_satisfaction,review_score_distribution,5,3,0.1203,PASS
+customer_satisfaction,monthly_customer_satisfaction,23,4,0.3475,PASS
+customer_satisfaction,delivery_vs_satisfaction,2,4,2.239,PASS
+customer_satisfaction,delay_vs_satisfaction,5,5,2.0795,PASS
+customer_satisfaction,order_status_vs_satisfaction,8,4,1.1785,PASS
+customer_satisfaction,freight_vs_satisfaction,4,4,2.3069,PASS
+customer_satisfaction,review_comment_participation,5,4,0.4627,PASS
+customer_satisfaction,regional_customer_satisfaction,27,4,1.5779,PASS
+customer_satisfaction,negative_review_diagnostics,14449,10,1.7044,PASS

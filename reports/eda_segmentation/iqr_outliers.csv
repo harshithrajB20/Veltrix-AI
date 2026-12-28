@@ -1,0 +1,7 @@
+feature,lower_bound,upper_bound,observations,outliers
+item_count,1.0,1.0,96478,9635
+merchandise_value,-110.1,305.9,96478,7659
+freight_value,-1.4012499999999992,39.26875,96478,9697
+recorded_payment,-109.79500000000002,348.005,96478,7576
+delivery_days,-6.655000000000001,29.145000000000003,96470,4903
+average_review_score,2.5,6.5,95832,12237

@@ -1,0 +1,10 @@
+table_name,expected_rows,imported_rows,difference,duration_seconds,status
+categories,74,74,0,0.04,PASS
+customers,99441,99441,0,7.79,PASS
+sellers,3095,3095,0,0.27,PASS
+products,32951,32951,0,2.81,PASS
+orders,99441,99441,0,13.19,PASS
+order_items,112650,112650,0,13.17,PASS
+payments,103886,103886,0,7.65,PASS
+reviews,99224,99224,0,8.84,PASS
+geolocation,738332,738332,0,42.01,PASS

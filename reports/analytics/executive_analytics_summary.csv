@@ -1,0 +1,9 @@
+query_name,result_rows,result_columns,duration_seconds,status
+business_overview,1,6,0.9893,PASS
+financial_performance,1,6,0.3817,PASS
+payment_performance,1,4,1.2233,PASS
+order_status_distribution,8,3,0.3557,PASS
+order_fulfilment_kpis,1,6,0.1804,PASS
+delivery_performance,1,5,1.2144,PASS
+customer_satisfaction,1,6,0.1008,PASS
+dataset_coverage,1,3,0.005,PASS

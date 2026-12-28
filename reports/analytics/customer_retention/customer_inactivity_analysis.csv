@@ -1,0 +1,5 @@
+activity_status,customer_count,repeat_customers,average_recency_days,customer_percentage
+Recently Active,6621,207,18.59,7.09
+Cooling,11769,404,60.24,12.61
+Inactive,19587,619,136.61,20.98
+Long-term Inactive,55381,1571,338.67,59.32

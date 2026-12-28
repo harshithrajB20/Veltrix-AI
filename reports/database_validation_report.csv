@@ -1,0 +1,62 @@
+validation_check,expected,actual,status
+categories row count,74,74,PASS
+customers row count,99441,99441,PASS
+sellers row count,3095,3095,PASS
+products row count,32951,32951,PASS
+orders row count,99441,99441,PASS
+order_items row count,112650,112650,PASS
+payments row count,103886,103886,PASS
+reviews row count,99224,99224,PASS
+geolocation row count,738332,738332,PASS
+Total database records,1289094,1289094,PASS
+categories primary key,['product_category_name'],['product_category_name'],PASS
+customers primary key,['customer_id'],['customer_id'],PASS
+sellers primary key,['seller_id'],['seller_id'],PASS
+products primary key,['product_id'],['product_id'],PASS
+orders primary key,['order_id'],['order_id'],PASS
+order_items primary key,"['order_id', 'order_item_id']","['order_id', 'order_item_id']",PASS
+payments primary key,"['order_id', 'payment_sequential']","['order_id', 'payment_sequential']",PASS
+reviews primary key,['review_row_id'],['review_row_id'],PASS
+geolocation primary key,['geolocation_id'],['geolocation_id'],PASS
+orders.customer_id constraint,True,True,PASS
+orders.customer_id orphan records,0,0,PASS
+order_items.order_id constraint,True,True,PASS
+order_items.order_id orphan records,0,0,PASS
+order_items.product_id constraint,True,True,PASS
+order_items.product_id orphan records,0,0,PASS
+order_items.seller_id constraint,True,True,PASS
+order_items.seller_id orphan records,0,0,PASS
+payments.order_id constraint,True,True,PASS
+payments.order_id orphan records,0,0,PASS
+reviews.order_id constraint,True,True,PASS
+reviews.order_id orphan records,0,0,PASS
+products.product_category_name constraint,True,True,PASS
+products.product_category_name orphan records,0,0,PASS
+order_items.price total,13591643.70,13591643.70,PASS
+order_items.freight_value total,2251909.54,2251909.54,PASS
+payments.payment_value total,16008872.12,16008872.12,PASS
+orders.order_id null values,0,0,PASS
+orders.customer_id null values,0,0,PASS
+orders.order_status null values,0,0,PASS
+orders.order_purchase_timestamp null values,0,0,PASS
+orders.order_approved_at null values,160,160,PASS
+orders.order_delivered_carrier_date null values,1783,1783,PASS
+orders.order_delivered_customer_date null values,2965,2965,PASS
+orders.order_estimated_delivery_date null values,0,0,PASS
+products.product_id null values,0,0,PASS
+products.product_category_name null values,0,0,PASS
+products.product_name_length null values,610,610,PASS
+products.product_description_length null values,610,610,PASS
+products.product_photos_qty null values,610,610,PASS
+products.product_weight_g null values,2,2,PASS
+products.product_length_cm null values,2,2,PASS
+products.product_height_cm null values,2,2,PASS
+products.product_width_cm null values,2,2,PASS
+reviews.review_id null values,0,0,PASS
+reviews.order_id null values,0,0,PASS
+reviews.review_score null values,0,0,PASS
+reviews.review_comment_title null values,87656,87656,PASS
+reviews.review_comment_message null values,58247,58247,PASS
+reviews.review_creation_date null values,0,0,PASS
+reviews.review_answer_timestamp null values,0,0,PASS
+Total secondary indexes,18,18,PASS

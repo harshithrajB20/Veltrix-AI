@@ -1,0 +1,11 @@
+module,query_name,result_rows,result_columns,duration_seconds,status
+payment_behaviour,payment_overview,1,5,0.9936,PASS
+payment_behaviour,payment_method_distribution,5,6,1.3391,PASS
+payment_behaviour,payment_value_contribution,5,3,0.5699,PASS
+payment_behaviour,credit_card_installments,24,5,0.7097,PASS
+payment_behaviour,installment_segmentation,6,4,0.5597,PASS
+payment_behaviour,multiple_payment_methods,3,4,0.5711,PASS
+payment_behaviour,monthly_payment_trends,90,4,2.4039,PASS
+payment_behaviour,regional_payment_preferences,106,5,1.7659,PASS
+payment_behaviour,payment_method_order_status,28,5,3.7689,PASS
+payment_behaviour,payment_value_segmentation,4,4,0.3635,PASS
